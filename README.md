@@ -3,13 +3,29 @@
 <p align="center">
 
 
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Junior+developer+en+progreso+%F0%9F%93%88%F0%9F%92%BB)](https://git.io/typing-svg)
+
 
 ## **Acerca de mi**
 
-<br>
+
+ *Edad= 17 años*
+
+
+ *Floridablanca, Santander*
+
+ ***Español** (Nativo) , **Ingles** (Intermedio, en proceso)*
+
 
 ***Soy estudiante de programación y disfruto creando cosas con código y aprendiendo en el proceso. Actualmente trabajo con Python y me gusta crear soluciones sencillas y prácticas a los problemas. Ahora mismo, estoy enfocado en mejorar mis habilidades en la materia.***
 
+## **Contexto e Intereses**
+***Desde pequeño siempre me ha apasionado el aprender cosas nuevas, entre estas, las nuevas y constantes tecnologías que desde pequeño empezaron a tener mayor impacto en el mundo, como los videojuegos, el desarrollo e implementacion en el dia a dia de objetos como neveras, televisores, computadores, telefonos celulares y demás.***
+
+
+- **Gusto por *Age of Empires*, *Dishonored*, *WoW*, *Battlefield*, *Gastronomia*, *Arte* y *tecnologia*.**
 
 
 <p align="center">
@@ -42,10 +58,17 @@
 
 <p align="center">
 
-- **Lenguajes**:
+- **Lenguajes Aprendidos**:
     
     ![Python](https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
 
+
+## Lenguajes a aprender:
+<p>
+    <a href="#"><img alt="CSS" src="https://img.shields.io/badge/CSS%20-%231572B6.svg?logo=css3&logoColor=white"></a>
+    <a href="#"><img alt="HTML" src="https://img.shields.io/badge/HTML%20-%23E34F26.svg?logo=html5&logoColor=white"></a>
+    <a href="#"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?logo=javascript&logoColor=black"></a>
+</p>
 <br>   
 
 
@@ -65,7 +88,10 @@
     ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)   
 
 
+
+
 </p>
+
 
 <br>
 
